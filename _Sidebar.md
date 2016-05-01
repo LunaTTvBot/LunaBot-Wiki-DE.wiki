@@ -1,2 +1,2 @@
 * [[Plugins & Modules|Modules-&-Plugins]]
-  * [[Umfrage Plugin|Poll]]
+  * [[Umfrage Plugin|Umfragen]]
