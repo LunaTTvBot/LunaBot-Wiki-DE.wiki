@@ -1,1 +1,1 @@
-Welcome to the iBot-Wiki-DE wiki!
+Willkommen zur deutschen iBot Wiki!
