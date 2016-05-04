@@ -2,7 +2,7 @@
 von Patrick Conrad (SuNflOw1991)
 
 ## Funktionsweise:
-Moderatoren und der Streamer selber können Umfragen anlegen. Diese können, mit diesem Umfragen Plugin, einfach verwaltet werden. Leider ist es nicht möglich eine einmal angelegte Umfrage zu bearbeiten, da die Syntax für das Kommando zu kompliziert werden würde. Dafür kannst du aber so viele Umfragen anlegen wie du möchtest :speak_no_evil:. Die meisten Kommandos kannst du, via privat Chat (whisper), direkt an den Bot senden. Die einzige Ausnahme ist das Anlegekommando. Dies funktioniert nur öffentlich weil der Bot sonst nicht weiß, in welchen Channel er die Chatter auffordern soll abzustimmen. Im Gegensatz dazu funktionieren alle Kommandos via öffentlichen Chat in einem Channel.  Lass uns einem Blick auf die Funktionsweise werfen:
+Moderatoren und der Streamer selber können Umfragen anlegen. Diese können, mit diesem Umfragen Plugin, einfach verwaltet werden. Leider ist es nicht möglich eine einmal angelegte Umfrage zu bearbeiten, da die Syntax für das Kommando zu kompliziert werden würde. Dafür kannst du aber so viele Umfragen anlegen wie du möchtest :speak_no_evil:. Die meisten Kommandos kannst du, via privat Chat (whisper), direkt an den Bot senden. Die einzige Ausnahme ist das Startkommando. Dies funktioniert nur öffentlich weil der Bot sonst nicht weiß, in welchen Channel er die Chatter auffordern soll abzustimmen. Im Gegensatz dazu funktionieren alle Kommandos via öffentlichen Chat in einem Channel.  Lass uns einem Blick auf die Funktionsweise werfen:
 
 ### Umfrage anlegen
 Zu aller erst musst du mindestens eine Umfrage anlegen. Dies kannst du mit oder ohne einem Titel (Welcher in der Regel eine Frage ist) tun.  
@@ -89,5 +89,5 @@ der erste Wert steht für die Umfrage und der zweite Wert für die Option in die
 ## Änderungen:
 | Datum | Beschreibung |
 | -------------- | --- |
-| __2016.05.02__ | Kommandos vereinfacht (alte Schreibweise mit ``:` ist aber noch möglich).<br>Beschreibung für das Abstimmen hinzugefügt. |
+| __2016.05.02__ | Kommandos vereinfacht (alte Schreibweise mit `:` ist aber noch möglich).<br>Beschreibung für das Abstimmen hinzugefügt. |
 | __2016.04.29__ | Erste Veröffentlichung |
