@@ -1,1 +1,1 @@
-Willkommen zur deutschen iBot Wiki!
+Willkommen zur deutschen LunaBot Wiki!
